@@ -1,5 +1,7 @@
 # End-to-End Fraud Detection System
 
+**Live Demo:** [https://end-to-end-fraud-detection-system-yfsdaax4fhkkidgdkxdappf.streamlit.app/](https://end-to-end-fraud-detection-system-yfsdaax4fhkkidgdkxdappf.streamlit.app/)
+
 A machine learning-based financial transaction fraud detection application built with Python, Scikit-learn, Random Forest, optional XGBoost/LightGBM, Joblib, Streamlit, and Plotly.
 
 ## Features
@@ -14,8 +16,6 @@ If no dataset is present at `data/sample_transactions.csv`, `train_model.py` aut
 
 ## How to Run Locally (Windows)
 ```bash
-python -m venv venv
-venv\Scripts\activate
 pip install -r requirements.txt
 python train_model.py
 streamlit run app.py
